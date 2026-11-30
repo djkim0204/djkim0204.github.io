@@ -99,3 +99,31 @@
 .page-main .section { padding-top: 20px; }
 @media(max-width:620px){ .page-intro { padding-top:35px; } }
 
+
+.profile-contact {
+  margin-top: 20px;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.profile-contact p {
+  margin: 3px 0;
+}
+
+.profile-contact strong {
+  color: #17253b;
+}
+
+.profile-contact a {
+  color: #225b86;
+  text-decoration: none;
+}
+
+.profile-contact a:hover {
+  text-decoration: underline;
+}
+
+.profile-contact .contact-heading {
+  margin-top: 14px;
+}
+
