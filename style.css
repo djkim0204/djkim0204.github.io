@@ -223,3 +223,24 @@
     gap: 12px;
   }
 }
+
+
+/* Home introduction */
+.about-copy {
+  max-width: 950px;
+  font-size: 1rem;
+  line-height: 1.85;
+}
+
+.about-copy p {
+  margin: 0 0 18px;
+}
+
+.about-copy strong {
+  color: #17253b;
+  font-weight: 650;
+}
+
+.about-copy p:last-child {
+  margin-top: 24px;
+}
