@@ -366,3 +366,18 @@
   color: #163c5e;
   text-decoration: underline;
 }
+
+/* DOI link styling */
+.publication h3 .doi-link {
+  color: #0066CC;
+  font-size: 0.9em;
+  font-weight: 800;
+  text-decoration: none;
+  margin-left: 5px;
+  white-space: nowrap;
+}
+
+.publication h3 .doi-link:hover {
+  color: #004A99;
+  text-decoration: underline;
+}
