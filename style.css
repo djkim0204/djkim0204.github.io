@@ -351,22 +351,6 @@
 }
 
 
-/* DOI link next to publication title */
-.publication h3 .doi-link {
-  display: inline;
-  margin-left: 5px;
-  color: #225b86;
-  font-size: 0.85em;
-  font-weight: 600;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.publication h3 .doi-link:hover {
-  color: #163c5e;
-  text-decoration: underline;
-}
-
 /* DOI link styling */
 .publication h3 .doi-link {
   color: #0066CC;
