@@ -365,3 +365,33 @@
   color: #004A99;
   text-decoration: underline;
 }
+
+
+/* Improve readability */
+
+/* Home introduction */
+.about-copy {
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+/* CV */
+.cv-date,
+.cv-details p {
+  font-size: 16px;
+}
+
+.cv-details strong {
+  font-size: 17px;
+}
+
+/* Publications */
+.publication h3 {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.publication p {
+  font-size: 15px;
+  line-height: 1.75;
+}
