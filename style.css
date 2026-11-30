@@ -172,3 +172,54 @@
 .contact-list a:hover {
   text-decoration: underline;
 }
+
+
+/* Name and academic social icons */
+.name-social {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 12px;
+}
+
+.name-social h1 {
+  margin: 0;
+}
+
+.social-icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  padding: 8px;
+  background: #edf4fa;
+  border: 1px solid #e4eaf1;
+  border-radius: 9px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.social-icons a:hover {
+  background: #dcebf5;
+  transform: translateY(-2px);
+}
+
+.social-icons img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  opacity: 0.85;
+}
+
+@media (max-width: 620px) {
+  .name-social {
+    gap: 12px;
+  }
+}
