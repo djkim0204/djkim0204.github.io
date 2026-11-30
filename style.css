@@ -127,3 +127,48 @@
   margin-top: 14px;
 }
 
+
+/* Profile contact information */
+.profile-contact {
+  margin-top: 20px;
+  font-size: 0.95rem;
+}
+
+.contact-group {
+  margin-bottom: 15px;
+}
+
+.contact-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 5px;
+  color: #17253b;
+}
+
+.contact-icon {
+  font-size: 18px;
+  width: 22px;
+  text-align: center;
+}
+
+.contact-list {
+  margin: 0;
+  padding-left: 44px;
+  list-style-type: disc;
+}
+
+.contact-list li {
+  padding-left: 2px;
+  margin: 2px 0;
+  color: #63748b;
+}
+
+.contact-list a {
+  color: #225b86;
+  text-decoration: none;
+}
+
+.contact-list a:hover {
+  text-decoration: underline;
+}
