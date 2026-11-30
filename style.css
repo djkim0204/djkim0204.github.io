@@ -244,3 +244,108 @@
 .about-copy p:last-child {
   margin-top: 24px;
 }
+
+
+/* ===== Curriculum Vitae ===== */
+
+.cv-content {
+  max-width: 1000px;
+}
+
+.cv-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  margin-bottom: 38px;
+  background: #ffffff;
+  border: 1px solid #e4eaf1;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.cv-download:hover {
+  background: #edf4fa;
+  border-color: #225b86;
+  transform: translateY(-2px);
+}
+
+.cv-pdf-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 48px;
+  background: #b83a44;
+  color: white;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.cv-download-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.5;
+}
+
+.cv-download-text strong {
+  color: #17253b;
+  font-size: 15px;
+}
+
+.cv-download-text small {
+  color: #63748b;
+  font-size: 12px;
+}
+
+.cv-download-arrow {
+  color: #225b86;
+  font-size: 23px;
+  margin-left: 12px;
+}
+
+.cv-heading {
+  font-size: 1.25rem;
+  color: #17253b;
+  margin: 28px 0 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e4eaf1;
+}
+
+.cv-entry {
+  display: grid;
+  grid-template-columns: 205px 1fr;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.cv-date {
+  color: #63748b;
+  font-size: 0.9rem;
+}
+
+.cv-details strong {
+  color: #17253b;
+  font-size: 1rem;
+}
+
+.cv-details p {
+  color: #526782;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  margin: 3px 0;
+}
+
+.cv-details .cv-thesis {
+  font-style: italic;
+  margin-top: 7px;
+}
+
+@media (max-width: 620px) {
+  .cv-entry {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+}
